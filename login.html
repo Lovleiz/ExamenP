@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>MINEHELP</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Estilos CSS para login -->
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <!-- Fondo Minecraft decorativo (cielo + césped) -->
+    <div class="background-minehelp"></div>
+
+    <!-- Encabezado con logo -->
+    <div class="logo-header">
+        <img src="Imagen/minecraft-block.png" alt="block" class="logo-block">
+        <img src="Imagen/minehelp-logo.png" alt="minehelp" class="logo-title">
+    </div>
+
+    <!-- Contenedor del formulario de inicio de sesión -->
+    <div class="form-container">
+        <form class="login-form" autocomplete="off">
+            <!-- Campo para correo electrónico -->
+            <label for="email" class="form-label">Ingrese correo electronico:</label>
+            <input type="email" id="email" class="form-input" required >
+
+            <!-- Campo para contraseña -->
+            <label for="password" class="form-label">Ingrese contrasena:</label>
+            <input type="password" id="password" class="form-input" required >
+
+            <!-- Botón para enviar y procesar el inicio de sesión -->
+            <button type="button" id="btn-login">INICIAR SESION</button>
+        </form>
+
+        <!-- Enlace para ir a registrar si no tienen cuenta -->
+        <p class="login-link">
+            ¿No tienes una cuenta? <a href="#" id="register">Registrate</a>
+        </p>
+    </div>
+
+    <!-- Archivo JavaScript para lógica -->
+    <script src="login.js"></script>
+</body>
+</html>
